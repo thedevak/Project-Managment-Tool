@@ -1,0 +1,8 @@
+{
+  "name": "Remix FreelanceOS",
+  "description": "A complete freelance business management dashboard with projects, tasks, invoicing, and expense tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
